@@ -19,4 +19,3 @@ const m = app.locals.mailer;
   console.log(/401: Key not found/.test(err) ? 'PASS brevo error message' : 'FAIL brevo error ' + err);
   process.exit(ok && /401/.test(err) ? 0 : 1);
 })();
-
