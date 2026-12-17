@@ -38,4 +38,3 @@ const server = app.listen(0, async () => {
   
   server.close(); process.exit(out.every(r => r[1]) ? 0 : 1);
 });
-
